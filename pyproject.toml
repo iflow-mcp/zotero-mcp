@@ -3,7 +3,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [project]
-name = "zotero-mcp"
+name = "iflow-mcp_zotero-mcp"
 version = "0.1.2"
 authors = [
   { name = "54yyyu", email = "54yyyu@github.com" },
@@ -47,6 +47,9 @@ zotero-mcp = "zotero_mcp.cli:main"
 [tool.black]
 line-length = 88
 target-version = ["py310"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/zotero_mcp"]
 
 [tool.isort]
 profile = "black"
